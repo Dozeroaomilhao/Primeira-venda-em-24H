@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Primeira Venda em 24H</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #000000; /* Fundo 100% preto */
+            color: #F5F5F5; /* Branco suave */
+        }
+        header {
+            background-color: #000000;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 10px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            font-size: 24px;
+            font-weight: 700;
+            background: linear-gradient(to right, #FFA500, #FFD966);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+        nav ul li {
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #F5F5F5;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #FFA500;
+        }
+        .buy-button {
+            background-color: #FFA500;
+            color: #000000;
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+            transition: background-color 0.3s;
+        }
+        .buy-button:hover {
+            background-color: #FFD966;
+        }
+        .fixed-buy-button {
+            position: fixed;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            background-color: #FFA500;
+            color: #000000;
+            padding: 15px 20px;
+            text-decoration: none;
+            font-weight: 700;
+            border-radius: 5px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.5);
+            transition: background-color 0.3s;
+            z-index: 1001;
+        }
+        .fixed-buy-button:hover {
+            background-color: #FFD966;
+        }
+        section {
+            padding: 100px 20px 50px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+        .hero {
+            background: linear-gradient(135deg, #000000, #111111);
+        }
+        .benefits, .testimonials, .guarantee, .contact {
+            background-color: #000000;
+        }
+        h1, h2 {
+            color: #FFD966;
+        }
+        p {
+            color: #F5F5F5;
+        }
+        .icon {
+            width: 40px;
+            height: 40px;
+            margin: 10px;
+            transition: transform 0.3s;
+        }
+        .icon:hover {
+            transform: scale(1.1);
+        }
+        footer {
+            background-color: #111111;
+            padding: 20px;
+            text-align: center;
+        }
+        footer a {
+            margin: 0 10px;
+        }
+        .qr-code {
+            width: 100px;
+            height: 100px;
+            margin: 20px auto;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">Primeira Venda em 24H</div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#depoimentos">Depoimentos</a></li>
+                <li><a href="#garantia">Garantia</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </nav>
+        <a href="https://pay.cakto.com.br/CG6miE9?affiliate=Vnh9NucB" class="buy-button">COMPRAR AGORA ➡</a>
+    </header>
+
+    <a href="https://pay.cakto.com.br/CG6miE9?affiliate=Vnh9NucB" class="fixed-buy-button">COMPRAR AGORA ➡</a>
+
+    <section id="inicio" class="hero">
+        <h1>Bem-vindo à Primeira Venda em 24H</h1>
+        <p>Descubra como alcançar sua primeira venda em apenas 24 horas com nossas estratégias comprovadas.</p>
+        <a href="https://pay.cakto.com.br/CG6miE9?affiliate=Vnh9NucB" class="buy-button">Saiba Mais</a>
+    </section>
+
+    <section id="beneficios" class="benefits">
+        <h2>Benefícios</h2>
+        <p>Liste aqui os benefícios do produto ou serviço. Por exemplo: Aumento de vendas, estratégias rápidas, suporte 24/7, etc.</p>
+        <!-- Adicione mais conteúdo conforme necessário -->
+    </section>
+
+    <section id="depoimentos" class="testimonials">
+        <h2>Depoimentos</h2>
+        <p>Veja o que nossos clientes dizem: "Incrível! Consegui minha primeira venda em menos de 24 horas!" - Cliente Satisfeito.</p>
+        <!-- Adicione mais depoimentos -->
+    </section>
+
+    <section id="garantia" class="guarantee">
+        <h2>Garantia</h2>
+        <p>Garantia de satisfação total. Se não ficar satisfeito, devolvemos seu dinheiro.</p>
+    </section>
+
+    <section id="contato" class="contact">
+        <h2>Contato</h2>
+        <p>Entre em contato conosco:</p>
+        <a href="https://wa.me/5516993249162" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp" class="icon">
+        </a>
+        <a href="https://www.instagram.com/mente.visionariahp" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram" class="icon">
+        </a>
+        <div class="qr-code">
+            <img src="mente.visionariahp_qr.png" alt="QR Code Instagram" style="width: 100%; height: auto;">
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2023 Primeira Venda em 24H. Todos os direitos reservados.</p>
+        <a href="https://wa.me/5516993249162" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/whatsapp.png" alt="WhatsApp" class="icon">
+        </a>
+        <a href="https://www.instagram.com/mente.visionariahp" target="_blank">
+            <img src="https://img.icons8.com/color/48/000000/instagram-new.png" alt="Instagram" class="icon">
+        </a>
+    </footer>
+
+    <script>
+        // Smooth scrolling para os links do menu
+        document.querySelectorAll('nav a').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
